@@ -198,6 +198,23 @@ section.light .proj,section.light .v,section.light .p-card{box-shadow:0 3px 14px
 .hero-orb .disc img{width:72%;border-radius:50%}
 @media(max-width:1100px){.hero-orb{display:none}}
 @media(prefers-reduced-motion:reduce){.orbit{animation:none}}
+.mmf{padding:90px 0}
+.mmf-grid{display:grid;grid-template-columns:minmax(220px,340px) 1fr;gap:56px;align-items:center}
+.mmf-poster{position:relative;display:block;border-radius:18px}
+.mmf-poster img{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:16px;border:1.5px solid #d4bf96;box-shadow:0 14px 40px rgba(23,20,15,.18)}
+.mmf-poster .orbit{inset:-14px;border-radius:24px}
+.mmf h2{font-size:clamp(1.9rem,4.5vw,2.8rem);font-weight:700;line-height:1.1;margin-bottom:14px}
+.mmf-lead{color:var(--mut);font-size:1.05rem;max-width:560px}
+.mmf-list{margin-top:18px;display:grid;gap:8px;list-style:none;color:var(--mut)}
+.mmf-list li{padding-left:22px;position:relative}
+.mmf-list li::before{content:"\2726";position:absolute;left:0;color:#c8650f}
+section.mmf .btn-ghost{color:#17140f;border-color:rgba(23,20,15,.25)}
+@media(max-width:760px){.mmf-grid{grid-template-columns:1fr;gap:34px}.mmf-poster{max-width:280px;margin:0 auto}}
+.y27{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+.y27 li{background:#fff;border:1px solid rgba(215,170,96,.45);border-radius:12px;padding:18px 20px 18px 46px;position:relative;box-shadow:0 3px 14px rgba(23,20,15,.06)}
+.y27 li::before{content:"2027";position:absolute;left:14px;top:20px;writing-mode:vertical-rl;transform:rotate(180deg);font-family:var(--mono);font-size:.62rem;letter-spacing:.12em;color:#c8650f}
+.y27 b{display:block;font-size:1rem;margin-bottom:4px;color:#17140f}
+.y27 span{color:#5b5346;font-size:.9rem}
 </style>
 </head>
 <body>
@@ -207,7 +224,8 @@ section.light .proj,section.light .v,section.light .p-card{box-shadow:0 3px 14px
     <a class="logo" href="#top" style="display:flex;align-items:center;gap:11px"><img src="assets/jd-logo.svg" alt="JD Group logo" style="height:40px;width:40px">JD<span>◆</span>GROUP</a>
     <div class="nav-links">
       <a href="companies.html">Companies</a>
-      <a href="#plan">Roadmap</a>
+      <a href="#mmf">MMF 3.0</a>
+      <a href="#y2027">2027 plans</a>
       <a href="#projects">Projects</a>
       <a href="#ventures">Ventures</a>
       <a href="pay.html">Pay online</a>
@@ -229,7 +247,7 @@ section.light .proj,section.light .v,section.light .p-card{box-shadow:0 3px 14px
       <a class="btn btn-ghost" href="companies.html">Our companies</a>
       <a class="btn btn-ghost" href="https://forms.gle/r1Rax6aYU5BPkGJT8" target="_blank" rel="noopener">Onboard your business</a>
     </div>
-    <div style="margin-top:26px"><a href="#projects" style="display:inline-flex;align-items:center;gap:10px;background:rgba(201,162,75,.1);border:1px solid rgba(201,162,75,.45);border-radius:30px;padding:9px 18px;color:var(--gold);text-decoration:none;font-family:var(--mono);font-size:.74rem;letter-spacing:.1em">&#9679; NOW PLANNING &nbsp;CPC ONE – CAPITAL TOWER, UDAIPUR &#8594;</a></div>
+    <div style="margin-top:26px"><a href="#mmf" style="display:inline-flex;align-items:center;gap:10px;background:rgba(255,122,26,.12);border:1px solid rgba(255,122,26,.5);border-radius:30px;padding:9px 18px;color:#ff9a4d;text-decoration:none;font-family:var(--mono);font-size:.74rem;letter-spacing:.1em;margin:0 10px 10px 0">&#9679; 31 DEC &nbsp;MEGA MUSIC FESTIVAL MMF 3.0 &#8594;</a><a href="#projects" style="display:inline-flex;align-items:center;gap:10px;background:rgba(201,162,75,.1);border:1px solid rgba(201,162,75,.45);border-radius:30px;padding:9px 18px;color:var(--gold);text-decoration:none;font-family:var(--mono);font-size:.74rem;letter-spacing:.1em">&#9679; NOW PLANNING &nbsp;CPC ONE – CAPITAL TOWER, UDAIPUR &#8594;</a></div>
     <div class="stats">
       <div class="stat"><b>25<i>+</i></b><span>years building</span></div>
       <div class="stat"><b>15<i>+</i></b><span>ventures & investments</span></div>
@@ -253,6 +271,26 @@ section.light .proj,section.light .v,section.light .p-card{box-shadow:0 3px 14px
     <figure><img src="assets/ventures/photo-cpc.jpg" alt="" aria-hidden="true" loading="lazy"><figcaption>CPC Real Estate</figcaption></figure>
   </div>
 </div>
+
+<section id="mmf" class="light mmf">
+  <div class="wrap mmf-grid">
+    <a class="mmf-poster" href="https://www.pronite.in/events/mmf-3"><span class="orbit" aria-hidden="true"></span><img src="assets/ventures/mmf-3-poster.jpg" alt="Mega Music Festival MMF 3.0 poster" loading="lazy"></a>
+    <div>
+      <div class="eyebrow">Hosted by Pronite · 31 December 2026</div>
+      <h2>Mega Music Festival MMF 3.0</h2>
+      <p class="mmf-lead">New Year's Eve at The Udaisarovar, Udaipur. A Bollywood and Bollytech night by the lake, with a DJ, fireworks, gala dinner and bonfire, then a camp under the stars and breakfast at sunrise.</p>
+      <ul class="mmf-list">
+        <li>Lakeside camp stay, food, party and unlimited drinks from 9:30 PM to midnight in one pass</li>
+        <li>Check-in 5 PM, sunset by the lake, 2027 countdown at midnight</li>
+        <li>Couple passes, stag passes and group tables, 18+ only</li>
+      </ul>
+      <div class="hero-ctas" style="margin-top:22px">
+        <a class="btn btn-jd" href="https://www.pronite.in/events/mmf-3#book">Book passes on Pronite</a>
+        <a class="btn btn-ghost" href="https://www.pronite.in/events/mmf-3">Full details</a>
+      </div>
+    </div>
+  </div>
+</section>
 
 <section class="one" id="one">
   <div class="wrap">
@@ -340,6 +378,27 @@ section.light .proj,section.light .v,section.light .p-card{box-shadow:0 3px 14px
         <div class="city"><b>CPC One — Capital Tower</b><span>1,20,000 sq ft saleable — near Geetanjali Hospital</span></div>
       </div>
     </div>
+  </div>
+</section>
+
+<section id="y2027" class="light">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Next year</div>
+      <h2>Coming in 2027</h2>
+      <p>What the group is launching next year. Plans and dates may change.</p>
+    </div>
+    <ul class="y27">
+      <li><b>Pronite</b><span>Tickets for every New Year and big party in Udaipur, from our own and partner events, on pronite.in</span></li>
+      <li><b>Pronite</b><span>Pass resale and advance booking, so guests can lock early prices</span></li>
+      <li><b>Hotel & villas</b><span>Launch of the 150-room hotel and 25 private villas to HNI buyers</span></li>
+      <li><b>The Arc House</b><span>The 8-room luxury villa in Badi opens for guests</span></li>
+      <li><b>The Crown Fort House</b><span>Crown memberships open for doctors, professionals, artists and Udaipur residents</span></li>
+      <li><b>RM Motors</b><span>Launch of our automobile venture</span></li>
+      <li><b>Rudra Wellness</b><span>Planning of the wellness, health and longevity project</span></li>
+      <li><b>JD Group</b><span>A new office in Bengaluru</span></li>
+      <li><b>JD One</b><span>Team and guest services on WhatsApp across all JD businesses</span></li>
+    </ul>
   </div>
 </section>
 
