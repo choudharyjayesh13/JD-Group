@@ -123,14 +123,12 @@ footer a{color:var(--mut)}
 
 <h2>Eat, drink &amp; party</h2>
 <div class="list">
-  <a class="item" href="../ventures/illuzion.html"><img src="../assets/ventures/logo-illuzion.png" alt=""><div class="t"><b>Illuzion Bar &amp; Lounge</b><span>Bar &amp; club · Belmonte campus</span></div><span class="go">&#8594;</span></a>
   <a class="item" href="https://www.pronite.in"><img src="../assets/ventures/logo-pronite.png" alt=""><div class="t"><b>Pronite.in</b><span>Events &amp; nightlife platform</span></div><span class="go">&#8599;</span></a>
 </div>
 
 <h2>Lifestyle &amp; more</h2>
 <div class="list">
   <a class="item" href="../ventures/jd-production.html"><img src="../assets/icon-192.png" alt=""><div class="t"><b>JD Production &amp; Entertainers</b><span>Events &amp; entertainment</span></div><span class="go">&#8594;</span></a>
-  <a class="item" href="../ventures/one-network.html"><img src="../assets/ventures/logo-onenetwork.png" alt=""><div class="t"><b>One Network</b><span>Private members' circle</span></div><span class="go">&#8594;</span></a>
   <a class="item" href="../ventures/bpcl-barisadri.html"><img src="../assets/ventures/logo-bpcl.png" alt=""><div class="t"><b>BPCL Barisadri</b><span>Filling station · since 1995</span></div><span class="go">&#8594;</span></a>
 </div>
 
@@ -224,9 +222,9 @@ var INTENTS=[
    pendingBooking={num:WA_RESORT,label:"an event at The Udaisarovar"};
    say("We host <b>weddings, phere, birthdays, Holi parties, DJ nights &amp; corporate offsites</b> by the lake at The Udaisarovar — full stage, d&#233;cor and production by JD Production.\n\n&#8226; Wedding setup — from ₹1,00,000\n&#8226; With catering — from ₹1,50,000\n&#8226; Up to 150 guests\n\nShare your <b>date, occasion and guest count</b> and I'll pass it straight to the events team.",
    [{label:"Plan my event",href:wa(WA_RESORT,"Hello, I want to plan an event at The Udaisarovar")}]);}},
- {k:["party","club","night","dj","illuzion","pronite","dance"],
-  f:function(){say("Tonight's options &#127911;\n\n&#8226; <b>Illuzion Bar &amp; Lounge</b> — Udaipur's most sophisticated club, at The Belmonte House (themed nights, cocktails, Chinese &amp; North Indian kitchen)\n&#8226; <b>Pronite.in</b> — the city's event &amp; ticket platform: see what's on tonight",
-   [{label:"Table at Illuzion",href:wa(WA_GROUP,"Illuzion table booking")},{label:"Events on Pronite",href:"https://www.pronite.in",orange:true}]);}},
+ {k:["party","club","night","dj","pronite","dance"],
+  f:function(){say("Tonight's parties in Udaipur are on <b>Pronite.in</b>: see every event and book your pass there.",
+   [{label:"Events on Pronite",href:"https://www.pronite.in",orange:true}]);}},
  {k:["cpc one","capital tower","invest","showroom","showrooms","office","offices","retail","crown fort","tower"],
   f:function(){say("<b>CPC One – Capital Tower</b> &#127959; our flagship upcoming landmark near Geetanjali Hospital, Udaipur:\n\n&#8226; ~1,20,000 sq ft saleable in ~1,50,000 sq ft construction\n&#8226; 24 premium showrooms (624 sq ft) + 2 anchors (3,500 sq ft)\n&#8226; 16 premium offices (600 sq ft)\n&#8226; 5–6 F&amp;B outlets · 2-level basement parking\n&#8226; Crowned by <b>The Crown Fort House</b> — a 60–80 key business hotel\n&#8226; Target: 2028–30\n\nRetail, office and partnership enquiries are open.",
    [{label:"Enquire now",href:wa(WA_GROUP,"CPC One Capital Tower enquiry")},{label:"Project page",href:"../ventures/cpc-one.html",orange:true}]);}},
