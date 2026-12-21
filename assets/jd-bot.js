@@ -92,9 +92,9 @@
         pendingBooking = { num: WA_RESORT, label: "an event at The Udaisarovar" };
         say("We host <b>weddings, phere, birthdays, Holi parties, DJ nights &amp; corporate offsites</b> by the lake — full stage, décor and production by JD Production.\n\n• Wedding setup — from ₹1,00,000\n• With catering — from ₹1,50,000\n• Up to 150 guests\n\nShare your <b>date, occasion and guest count</b> and I'll pass it straight to the events team.",
           [{ label: "Plan my event", href: wa(WA_RESORT, "Hello, I want to plan an event at The Udaisarovar") }]); } },
-    { k: ["party", "club", "night", "dj", "pronite", "dance"],
-      f: function () { say("Tonight's parties in Udaipur are on <b>Pronite.in</b>: see every event and book your pass there.",
-        [{ label: "Events on Pronite", href: "https://www.pronite.in", orange: true }]); } },
+    { k: ["party", "club", "night", "dj", "pronite", "dance", "mmf", "new year", "31st", "nye"],
+      f: function () { say("&#127878; <b>Mega Music Festival MMF 3.0</b>: New Year's Eve, 31 December, at The Udaisarovar. DJ night, fireworks, gala dinner and a lakeside camp stay. Book at pronite.in/events/mmf-3\n\nEvery other Udaipur party is on <b>Pronite.in</b> too.",
+        [{ label: "Book MMF 3.0", href: "https://www.pronite.in/events/mmf-3", orange: true }]); } },
     { k: ["cpc one", "capital tower", "invest", "showroom", "showrooms", "office", "offices", "retail", "crown fort", "tower"],
       f: function () { say("<b>CPC One – Capital Tower</b> 🏗 our flagship upcoming landmark near Geetanjali Hospital, Udaipur:\n\n• ~1,20,000 sq ft saleable in ~1,50,000 sq ft construction\n• 24 premium showrooms + 2 anchors\n• 16 premium offices · 5–6 F&amp;B outlets\n• Crowned by <b>The Crown Fort House</b> — a 60–80 key business hotel\n• Target: 2028–30\n\nRetail, office and partnership enquiries are open.",
         [{ label: "Enquire now", href: wa(WA_GROUP, "CPC One Capital Tower enquiry") }]); } },
