@@ -176,6 +176,28 @@ footer a:hover{color:var(--jd)}
 .hero-ctas{display:flex;flex-wrap:wrap;gap:12px}
 @media(max-width:560px){.hero-ctas .btn{flex:1 1 100%;text-align:center}}
 .nav-links a.btn-jd{color:#160b03}
+/* merged theme: white sections and rotating circles */
+section.light{--panel:#ffffff;--panel2:#fbf7ee;--txt:#17140f;--mut:#5b5346;--dim:#8a7f6c;--edge:rgba(215,170,96,.45);background:#fff;color:#17140f}
+section.light + section.light{border-top:1px solid rgba(215,170,96,.3)}
+section.light .eyebrow{color:#c8650f}
+.proj.hero-card.villas{background:radial-gradient(70% 120% at 85% 20%,rgba(255,122,26,.28),transparent 60%),linear-gradient(120deg,#0d1b14,#12241b)}
+section.light .hero-card{--txt:#e9f2ec;--mut:#c9d6ce;--dim:#9fb3a7;--edge:rgba(255,255,255,.18);color:#e9f2ec}
+section.light .proj,section.light .v,section.light .p-card{box-shadow:0 3px 14px rgba(23,20,15,.06)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.orbit{position:absolute;inset:-9px;border-radius:50%;border:1px solid rgba(215,170,96,.45);animation:spin 6s linear infinite;pointer-events:none}
+.orbit::before{content:"";position:absolute;top:-5px;left:50%;width:9px;height:9px;margin-left:-4.5px;border-radius:50%;background:#ee8122;box-shadow:0 0 14px #ee8122}
+.orbit.o2{inset:-26px;animation-duration:11s;animation-direction:reverse;border-style:dashed;border-color:rgba(255,122,26,.3)}
+.orbit.o2::before{background:#f4d390;box-shadow:0 0 14px #d7aa60}
+.v .th{position:relative;display:inline-block;width:58px;height:58px;margin:8px 0 18px 8px}
+.v .th .thumb{width:58px;height:58px;margin:0;border-radius:50%;border:1.5px solid #d4bf96;background:#fff}
+.v .th .thumb.cover{object-fit:cover}
+.v .th .thumb.ini{display:grid;place-items:center;background:#17140f;color:#d7aa60}
+.v:hover .orbit{border-color:#ee8122}
+.hero-orb{position:absolute;right:7%;top:50%;width:300px;height:300px;translate:0 -50%;z-index:1}
+.hero-orb .disc{position:absolute;inset:0;border-radius:50%;background:#fff;display:grid;place-items:center;border:1.5px solid #d4bf96;box-shadow:0 0 70px rgba(255,122,26,.3)}
+.hero-orb .disc img{width:72%;border-radius:50%}
+@media(max-width:1100px){.hero-orb{display:none}}
+@media(prefers-reduced-motion:reduce){.orbit{animation:none}}
 </style>
 </head>
 <body>
@@ -197,6 +219,7 @@ footer a:hover{color:var(--jd)}
 
 <header class="hero" id="top">
   <div class="gridlines"></div>
+  <div class="hero-orb" aria-hidden="true"><span class="orbit"></span><span class="orbit o2"></span><span class="disc"><img src="assets/brands/icon-512.png" alt=""></span></div>
   <div class="wrap">
     <div class="eyebrow">JD GROUP OF COMPANIES · EST. 1999</div>
     <h1>We invest in <span class="glow">the future.</span></h1>
@@ -320,7 +343,7 @@ footer a:hover{color:var(--jd)}
   </div>
 </section>
 
-<section id="plan">
+<section id="plan" class="light">
   <div class="wrap">
     <div class="sec-head">
       <div class="eyebrow">Roadmap · 2026–2036</div>
@@ -349,14 +372,26 @@ footer a:hover{color:var(--jd)}
   </div>
 </section>
 
-<section id="projects">
+<section id="projects" class="light">
   <div class="wrap">
     <div class="sec-head">
       <div class="eyebrow">In the works</div>
       <h2>What we're building next</h2>
-      <p>Three projects in active planning — the next chapter of the group after 25 years of hotels, townships and events.</p>
+      <p>Projects in active planning — the next chapter of the group after 25 years of hotels, townships and events.</p>
     </div>
     <div class="proj-grid">
+      <div class="proj hero-card villas">
+        <span class="stage">Launching soon · For HNI investors</span>
+        <h3>150-room hotel &amp; 25 private villas</h3>
+        <p>Our next hospitality destination: a 150-room hotel alongside 25 private luxury villas of 5 rooms each, offered to a small circle of HNI buyers.</p>
+        <div class="facts">
+          <div><b>150</b><span>hotel rooms</span></div>
+          <div><b>25</b><span>private villas</span></div>
+          <div><b>5</b><span>rooms per villa</span></div>
+          <div><b>₹9–10 Cr</b><span>per villa</span></div>
+        </div>
+        <p style="margin-top:18px"><a class="btn btn-jd" style="padding:11px 22px" href="https://wa.me/918233334435?text=I%27d%20like%20details%20of%20the%2025%20private%20villas">Register interest</a></p>
+      </div>
       <div class="proj hero-card">
         <span class="stage">Flagship project · Near Geetanjali Hospital, Udaipur · CPC Pvt. Ltd.</span>
         <h3>CPC One – Capital Tower</h3>
@@ -392,7 +427,7 @@ footer a:hover{color:var(--jd)}
   </div>
 </section>
 
-<section id="ventures">
+<section id="ventures" class="light">
   <div class="wrap">
     <div class="sec-head">
       <div class="eyebrow">Live today</div>
@@ -400,23 +435,23 @@ footer a:hover{color:var(--jd)}
       <p>Tap a card to open its page. Newer ventures show their name until their logo and page are ready.</p>
     </div>
     <div class="v-grid">
-      <a class="v" href="ventures/udaisarovar.html"><img class="thumb cover" src="assets/ventures/photo-udaisarovar.jpg" alt="" loading="lazy"><span class="tag">Flagship resort</span><h3>The Udaisarovar</h3><p>Lakeside cottages, villa buyouts & camping — Udaipur.</p><span class="go">View venture &#8594;</span></a>
-      <a class="v" href="ventures/kirti-plaza.html"><img class="thumb cover" src="assets/ventures/photo-kirtiplaza.jpg" alt="" loading="lazy"><span class="tag">Hotel</span><h3>Hotel Kirti Plaza</h3><p>25-room business &amp; family hotel in Chittorgarh, since 2002.</p><span class="go">View venture &#8594;</span></a>
-      <a class="v" href="ventures/cpc.html"><img class="thumb" src="assets/ventures/logo-cpc.png" alt="" loading="lazy"><span class="tag">Real estate</span><h3>CPC — Choudhary Properties and Consultancy</h3><p>Townships & land development since 1999 — the group's foundation.</p><span class="go">View venture &#8594;</span></a>
-      <a class="v" href="ventures/jd-production.html"><span class="tag">Events</span><h3>JD Production</h3><p>Artists, stages & destination celebrations.</p><span class="go">View venture &#8594;</span></a>
-      <a class="v" href="ventures/pronite.html"><img class="thumb" src="assets/ventures/logo-pronite.png" alt="" loading="lazy"><span class="tag">Nightlife tech</span><h3>Pronite.in</h3><p>Udaipur's nightlife & events platform.</p><span class="go">View venture &#8594;</span></a>
-      <a class="v" href="ventures/illuzion.html"><img class="thumb" src="assets/ventures/logo-illuzion.png" alt="" loading="lazy"><span class="tag">Bar & club</span><h3>Illuzion Bar & Lounge</h3><p>Cocktails, music & late nights.</p><span class="go">View venture &#8594;</span></a>
-      <a class="v" href="ventures/one-network.html"><img class="thumb" src="assets/ventures/logo-onenetwork.png" alt="" loading="lazy"><span class="tag">Private network</span><h3>One Network</h3><p>The group's private members' circle.</p><span class="go">View venture &#8594;</span></a>
-      <a class="v" href="ventures/bpcl-barisadri.html"><img class="thumb" src="assets/ventures/logo-bpcl.png" alt="" loading="lazy"><span class="tag">Filling station</span><h3>BPCL Barisadri</h3><p>Bharat Petroleum dealership — where it all began, 1995.</p><span class="go">View venture &#8594;</span></a>
-      <a class="v" href="ventures/stepwhere.html"><img class="thumb" src="assets/ventures/logo-stepwhere.png" alt="" loading="lazy"><span class="tag">Investment</span><h3>Stepwhere.in</h3><p>Smart child-safety footwear.</p><span class="go">View venture &#8594;</span></a>
-      <a class="v" href="ventures/aloe-e-cell.html"><img class="thumb cover" src="assets/ventures/photo-aloe.jpg" alt="" loading="lazy"><span class="tag">Investment</span><h3>Aloe E-Cell</h3><p>Eco-friendly aloe-based batteries.</p><span class="go">View venture &#8594;</span></a>
-      <a class="v" href="ventures/cpc-one.html" style="border-color:rgba(201,162,75,.5)"><img class="thumb cover" src="assets/ventures/photo-crownfort.jpg" alt="" loading="lazy"><span class="tag" style="color:var(--gold)">Flagship · coming soon</span><h3>CPC One – Capital Tower</h3><p>1,20,000 sq ft saleable — retail, offices, F&amp;B &amp; business hotel near Geetanjali Hospital.</p><span class="go">View project &#8594;</span></a>
-      <a class="v" href="ventures/crown-fort-house.html"><img class="thumb" src="assets/ventures/logo-crownfort.png" alt="" loading="lazy"><span class="tag">Coming soon</span><h3>The Crown Fort House</h3><p>65+ key luxury hotel and membership club near Geetanjali Hospital.</p><span class="go">View venture &#8594;</span></a>
-      <div class="v soon-card"><span class="thumb ini">AH</span><span class="tag">Luxury villa</span><h3>The Arc House</h3><p>8-room luxury villa in Badi, Udaipur, with a private swimming pool and bathtubs.</p></div>
-      <div class="v soon-card"><span class="thumb ini">RM</span><span class="tag">Automobiles · launching soon</span><h3>RM Motors</h3><p>Details coming soon.</p></div>
-      <div class="v soon-card"><span class="thumb ini">CC</span><span class="tag">Retail</span><h3>Choudhary Collections</h3><p>Details coming soon.</p></div>
-      <div class="v soon-card"><span class="thumb ini">CCI</span><span class="tag">Investments</span><h3>Choudhary Capital &amp; Investments</h3><p>The group's investment arm.</p></div>
-      <div class="v soon-card"><span class="thumb ini">RW</span><span class="tag" style="color:var(--gold)">Coming soon</span><h3>Rudra Wellness, Health &amp; Longevity</h3><p>An upcoming wellness and longevity project.</p></div>
+      <a class="v" href="ventures/udaisarovar.html"><span class="th"><span class="orbit" aria-hidden="true"></span><img class="thumb cover" src="assets/ventures/photo-udaisarovar.jpg" alt="" loading="lazy"></span><span class="tag">Flagship resort</span><h3>The Udaisarovar</h3><p>Lakeside cottages, villa buyouts & camping — Udaipur.</p><span class="go">View venture &#8594;</span></a>
+      <a class="v" href="ventures/kirti-plaza.html"><span class="th"><span class="orbit" aria-hidden="true"></span><img class="thumb cover" src="assets/ventures/photo-kirtiplaza.jpg" alt="" loading="lazy"></span><span class="tag">Hotel</span><h3>Hotel Kirti Plaza</h3><p>25-room business &amp; family hotel in Chittorgarh, since 2002.</p><span class="go">View venture &#8594;</span></a>
+      <a class="v" href="ventures/cpc.html"><span class="th"><span class="orbit" aria-hidden="true"></span><img class="thumb" src="assets/ventures/logo-cpc.png" alt="" loading="lazy"></span><span class="tag">Real estate</span><h3>CPC — Choudhary Properties and Consultancy</h3><p>Townships & land development since 1999 — the group's foundation.</p><span class="go">View venture &#8594;</span></a>
+      <a class="v" href="ventures/jd-production.html"><span class="th"><span class="orbit" aria-hidden="true"></span><span class="thumb ini">JDP</span></span><span class="tag">Events</span><h3>JD Production</h3><p>Artists, stages & destination celebrations.</p><span class="go">View venture &#8594;</span></a>
+      <a class="v" href="ventures/pronite.html"><span class="th"><span class="orbit" aria-hidden="true"></span><img class="thumb" src="assets/ventures/logo-pronite.png" alt="" loading="lazy"></span><span class="tag">Nightlife tech</span><h3>Pronite.in</h3><p>Udaipur's nightlife & events platform.</p><span class="go">View venture &#8594;</span></a>
+      <a class="v" href="ventures/illuzion.html"><span class="th"><span class="orbit" aria-hidden="true"></span><img class="thumb" src="assets/ventures/logo-illuzion.png" alt="" loading="lazy"></span><span class="tag">Bar & club</span><h3>Illuzion Bar & Lounge</h3><p>Cocktails, music & late nights.</p><span class="go">View venture &#8594;</span></a>
+      <a class="v" href="ventures/one-network.html"><span class="th"><span class="orbit" aria-hidden="true"></span><img class="thumb" src="assets/ventures/logo-onenetwork.png" alt="" loading="lazy"></span><span class="tag">Private network</span><h3>One Network</h3><p>The group's private members' circle.</p><span class="go">View venture &#8594;</span></a>
+      <a class="v" href="ventures/bpcl-barisadri.html"><span class="th"><span class="orbit" aria-hidden="true"></span><img class="thumb" src="assets/ventures/logo-bpcl.png" alt="" loading="lazy"></span><span class="tag">Filling station</span><h3>BPCL Barisadri</h3><p>Bharat Petroleum dealership — where it all began, 1995.</p><span class="go">View venture &#8594;</span></a>
+      <a class="v" href="ventures/stepwhere.html"><span class="th"><span class="orbit" aria-hidden="true"></span><img class="thumb" src="assets/ventures/logo-stepwhere.png" alt="" loading="lazy"></span><span class="tag">Investment</span><h3>Stepwhere.in</h3><p>Smart child-safety footwear.</p><span class="go">View venture &#8594;</span></a>
+      <a class="v" href="ventures/aloe-e-cell.html"><span class="th"><span class="orbit" aria-hidden="true"></span><img class="thumb cover" src="assets/ventures/photo-aloe.jpg" alt="" loading="lazy"></span><span class="tag">Investment</span><h3>Aloe E-Cell</h3><p>Eco-friendly aloe-based batteries.</p><span class="go">View venture &#8594;</span></a>
+      <a class="v" href="ventures/cpc-one.html" style="border-color:rgba(201,162,75,.5)"><span class="th"><span class="orbit" aria-hidden="true"></span><img class="thumb cover" src="assets/ventures/photo-crownfort.jpg" alt="" loading="lazy"></span><span class="tag" style="color:var(--gold)">Flagship · coming soon</span><h3>CPC One – Capital Tower</h3><p>1,20,000 sq ft saleable — retail, offices, F&amp;B &amp; business hotel near Geetanjali Hospital.</p><span class="go">View project &#8594;</span></a>
+      <a class="v" href="ventures/crown-fort-house.html"><span class="th"><span class="orbit" aria-hidden="true"></span><img class="thumb" src="assets/ventures/logo-crownfort.png" alt="" loading="lazy"></span><span class="tag">Coming soon</span><h3>The Crown Fort House</h3><p>65+ key luxury hotel and membership club near Geetanjali Hospital.</p><span class="go">View venture &#8594;</span></a>
+      <div class="v soon-card"><span class="th"><span class="orbit" aria-hidden="true"></span><span class="thumb ini">AH</span></span><span class="tag">Luxury villa</span><h3>The Arc House</h3><p>8-room luxury villa in Badi, Udaipur, with a private swimming pool and bathtubs.</p></div>
+      <div class="v soon-card"><span class="th"><span class="orbit" aria-hidden="true"></span><span class="thumb ini">RM</span></span><span class="tag">Automobiles · launching soon</span><h3>RM Motors</h3><p>Details coming soon.</p></div>
+      <div class="v soon-card"><span class="th"><span class="orbit" aria-hidden="true"></span><span class="thumb ini">CC</span></span><span class="tag">Retail</span><h3>Choudhary Collections</h3><p>Details coming soon.</p></div>
+      <div class="v soon-card"><span class="th"><span class="orbit" aria-hidden="true"></span><span class="thumb ini">CCI</span></span><span class="tag">Investments</span><h3>Choudhary Capital &amp; Investments</h3><p>The group's investment arm.</p></div>
+      <div class="v soon-card"><span class="th"><span class="orbit" aria-hidden="true"></span><span class="thumb ini">RW</span></span><span class="tag" style="color:var(--gold)">Coming soon</span><h3>Rudra Wellness, Health &amp; Longevity</h3><p>An upcoming wellness and longevity project.</p></div>
     </div>
   </div>
 </section>
